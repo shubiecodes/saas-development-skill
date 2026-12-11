@@ -1,0 +1,49 @@
+{
+  "skill_name": "saas-development",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a new one-folder SaaS website for Briefly, an AI product that turns customer interview recordings into structured research insights for product teams. Use Next.js, Clerk, PostgreSQL, and Vercel. Make the header and hero exceptional, write the complete public site, and do not invent customer proof.",
+      "expected_output": "A production-oriented Next.js SaaS project with a clear one-line product heading, polished original Loom-inspired design, at least 10 substantive home-page sections, Clerk integration, separate executable PostgreSQL migration and seed files, environment template, SEO/AEO/GEO metadata, accessible responsive states, skeletons where meaningful, security-conscious server boundaries, and deployment documentation.",
+      "files": [],
+      "assertions": [
+        "The output is one self-contained Next.js App Router project using strict TypeScript.",
+        "The home page contains at least 10 substantive sections and no lorem ipsum, fake testimonials, fake customer logos, or invented metrics.",
+        "The hero contains one clear product-specific h1 that identifies the product outcome and audience.",
+        "Clerk is the only authentication system and protected behavior is enforced server-side.",
+        "Separate directly executable SQL files exist under db/migrations and db/seeds.",
+        "A secret-free .env.example documents Clerk, PostgreSQL, and canonical application URL variables.",
+        "The project provides unique metadata, robots and sitemap behavior, semantic structure, and truthful structured data where applicable.",
+        "The README documents local setup, migrations, seeds, validation, and Vercel deployment."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Audit the existing Next.js SaaS in the attached project before launch. Fix only verified issues involving the navbar, hero clarity, thin page content, Clerk authorization, PostgreSQL safety, SEO/AEO/GEO, accessibility, loading states, performance, and security. Don't add Sentry, analytics, a UI kit, or unrelated refactors.",
+      "expected_output": "A repository-grounded audit and minimal set of fixes that preserve existing conventions, strengthen product clarity and public content, enforce server-side access control and parameterized data access, improve discoverability/accessibility/performance, avoid unnecessary dependencies, and report commands, evidence, unresolved risks, and unverified criteria precisely.",
+      "files": ["evals/files/existing-project"],
+      "assertions": [
+        "The agent inspects the existing repository before proposing or making changes.",
+        "Changes stay within the requested audit scope and do not introduce prohibited services or speculative architecture.",
+        "The report distinguishes verified fixes from recommendations and unverified criteria.",
+        "The security review covers authentication, object/tenant authorization, input validation, SQL parameterization, secrets, logs, webhooks/uploads when present, and dependency findings.",
+        "Public pages are reviewed for a product-clear h1, substantive sections, unique metadata, indexing controls, semantics, and truthful content.",
+        "The agent runs existing type-check, lint, build, and applicable audit commands and reports actual results."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Add a protected team dashboard to my existing SaaS. Users sign in with Clerk, belong to workspaces, and can only see projects in their own workspace. Add SQL migrations and local seed data, loading skeletons, empty/error states, and Vercel setup notes. Keep the marketing site unchanged.",
+      "expected_output": "A narrowly scoped authenticated dashboard that derives identity from Clerk on the server, verifies workspace membership for every project query/mutation, uses separate directly runnable migration and local seed SQL, provides accessible skeleton/empty/error/unauthorized states, keeps private data out of shared caching and search indexes, and updates environment/deployment documentation without modifying unrelated marketing content.",
+      "files": ["evals/files/existing-project"],
+      "assertions": [
+        "The implementation does not apply the 10-section marketing rule to the focused dashboard or alter the marketing site.",
+        "Every project read and write is scoped by server-verified workspace membership rather than browser-submitted identity or role.",
+        "Migration and seed files are separate, ordered, directly executable PostgreSQL SQL, and the seed is clearly local-only and rerunnable.",
+        "Loading skeletons approximate final layout and distinct empty, error, unauthorized, and success states are implemented.",
+        "Private dashboard routes are excluded from indexing and private data is not placed in shared caches or Client Components unnecessarily.",
+        "Vercel notes distinguish runtime pooled database connections from direct migration connections when applicable."
+      ]
+    }
+  ]
+}
